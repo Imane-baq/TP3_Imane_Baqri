@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F3F7FC</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="primary">#2457F5</color>
+    <color name="primary_dark">#1639B7</color>
+    <color name="secondary_button">#DCE6FF</color>
+    <color name="text_primary">#11203B</color>
+    <color name="text_secondary">#5B6B88</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

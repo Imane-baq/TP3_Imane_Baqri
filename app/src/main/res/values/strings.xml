@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Météo Québec</string>
+    <string name="home_subtitle">Consulte les conditions météo actuelles de la ville de Québec.</string>
+    <string name="city_label">Ville</string>
+    <string name="quebec_city">Québec</string>
+    <string name="open_weather">Voir la météo</string>
+
+    <string name="current_weather">Météo actuelle</string>
+    <string name="weather_details">Détails météo</string>
+    <string name="show_details">Afficher les détails</string>
+    <string name="refresh">Actualiser</string>
+    <string name="retry">Réessayer</string>
+    <string name="back">Retour</string>
+    <string name="weather_icon">Icône météo</string>
+
+    <string name="min_temperature">Température minimale</string>
+    <string name="max_temperature">Température maximale</string>
+    <string name="feels_like">Ressenti</string>
+    <string name="humidity">Humidité</string>
+    <string name="wind">Vent</string>
+    <string name="pressure">Pression</string>
+
+    <string name="temperature_format">%.1f °C</string>
+    <string name="humidity_format">%d %%</string>
+    <string name="wind_format">%.1f m/s</string>
+    <string name="pressure_format">%d hPa</string>
+
+    <string name="error_missing_api_key">Ajoute ta clé OpenWeather dans le fichier local.properties.</string>
+    <string name="error_loading_weather">Erreur lors du chargement : %1$s</string>
+    <string name="unknown_error">Erreur inconnue</string>
+    <string name="no_data">Données indisponibles.</string>
+    <string name="back_home">Retour à l’accueil</string>
+</resources>
